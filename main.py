@@ -1,19 +1,18 @@
-"""One-line excuse generator for the make.fun bounty.
+"""One-line excuse for being late.
 
-Writes exactly one line of text (max 120 characters) to /output/entry.txt:
-the funniest, most human, most original excuse for being late.
-Standard library only, deterministic, no network, no input files.
+Writes a single funny excuse line to /output/entry.txt.
+Standard library only, deterministic, no network, no file reads.
 """
 
 import os
 
-EXCUSE = "I told my bed 'five more minutes' at 7am and woke up in a negotiation I clearly lost."
+LINE = "My alarm clock quit on the spot this morning -- fourteen snooze-hits count as constructive dismissal."
 
 
 def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(EXCUSE + "\n")
+        f.write(LINE + "\n")
 
 
 if __name__ == "__main__":
